@@ -1,6 +1,6 @@
-# React + Vite
+# CV Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This project made for [The Odin Project](https://www.theodinproject.com/lessons/node-path-react-new-cv-application)
 
 Currently, two official plugins are available:
 
